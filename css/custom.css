@@ -1,0 +1,35 @@
+/* câu 2*/
+.service__item{
+  display:flex; 
+  align-items:center;
+  gap:12px;
+  border:1px solid #eee; 
+  padding:14px; border-radius:8px; height:100%;
+  background:#fff;
+}
+.service__item i{
+    font-size:24px;
+    color:#e74c3c
+}
+
+
+.site-btn--outline{
+    background:#fff;
+    color:#111;
+    border:1px solid #111}
+.site-btn--outline:hover{
+    background:#111;
+    color:#fff
+}
+
+
+/* CÂU 4  */
+.error-text{
+    color:#e53935;
+    display:block;
+    font-size:12px;
+    margin-top:4px}
+input.invalid, textarea.invalid{
+    border-color:#e53935 !important;
+    background:#fff6f6
+}
